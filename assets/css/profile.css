@@ -516,7 +516,10 @@ h1 {
 }
 .extra-visual {
   display: block;
-  margin-top: 28px;
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: min(100%, 560px);
+  margin-top: 8px;
   border: 1px solid var(--line);
   padding: 6px;
   background: #fff;
