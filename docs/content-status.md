@@ -19,6 +19,7 @@
 - splk のフレンドID: フォローとフォロバについての注意書きを追加しました。
 - twst・splk カードの下（Other の手前）: ご本人から提供されたカードアイコン画像を中央に追加しました。
 - リンク欄: lit.link へのリンクを削除し、X のみにしました。
+- splk ギャラリー 1 枚目: ご本人から提供された新しいスクリーンショットに差し替えました（元画像 2576×1867 を幅 1600px に縮小）。
 
 表示上の扱い（文言は変更なし）:
 
@@ -27,7 +28,7 @@
 
 ## 画像
 
-lit.link の元画像（`splk-cards.webp` のみご本人提供）を、解像度を変えずに WebP へ変換しています。
+lit.link の元画像を、解像度を変えずに WebP へ変換しています。ただし `splk-cards.webp` と `splk-profile-screens.webp` はご本人提供の画像です（後者は幅 1600px に縮小）。
 
 | ファイル | 位置 | サイズ | ネタバレ |
 | --- | --- | --- | --- |
@@ -38,7 +39,7 @@ lit.link の元画像（`splk-cards.webp` のみご本人提供）を、解像�
 | `twst-chapter7-01.webp` | twst ギャラリー 3「⚠️7章ネタバレ」 | 400×183 | あり |
 | `twst-chapter7-02.webp` | twst ギャラリー 4「⚠️7章ネタバレ」 | 400×183 | あり |
 | `splk-card.webp` | splk 見出し下 | 960×548 | なし |
-| `splk-profile-screens.webp` | splk ギャラリー 1 | 960×695 | なし |
+| `splk-profile-screens.webp` | splk ギャラリー 1（ご本人提供の新しい画像） | 1600×1160 | なし |
 | `splk-personal-story-01〜03.webp` | splk ギャラリー 2〜4「⚠️ﾊﾟｿｽﾄﾈﾀﾊﾞﾚ」 | 381×400 / 183×400 ×2 | あり |
 | `splk-cards.webp` | twst・splk カードの下、中央（ご本人提供） | 780×255 | なし |
 | `lastly-oshi.webp` | Lastly | 539×960 | なし |
