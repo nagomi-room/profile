@@ -514,6 +514,19 @@ h1 {
   aspect-ratio: 16 / 9;
   object-fit: cover;
 }
+.extra-visual {
+  display: block;
+  margin-top: 28px;
+  border: 1px solid var(--line);
+  padding: 6px;
+  background: #fff;
+  box-shadow: 0 10px 28px #80545c12;
+}
+.extra-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .zoom {
   cursor: zoom-in;
 }
@@ -680,9 +693,6 @@ h1 {
   place-items: center;
   font: 18px var(--serif);
   color: var(--rose);
-}
-.link-icon-script {
-  font: italic 25px var(--serif);
 }
 .link-row strong {
   display: block;
