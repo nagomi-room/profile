@@ -44,8 +44,8 @@ window.ProfileGalleries.mount({
   splk: [
     {
       src: "images/splk-profile-screens.webp",
-      width: 960,
-      height: 695,
+      width: 1600,
+      height: 1160,
       alt: "ゲーム内のプロフィール、フォト詳細、スナップ詳細の3画面を並べたスクリーンショット",
       caption: "",
       spoiler: false,
